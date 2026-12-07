@@ -9,17 +9,45 @@ header {
   display: flex;
   justify-content: space-evenly;
 }
+
 header p{
   color: orange;
+  font-size: 18px;
+  text-shadow: ;
 }
 
 .image {
   width: 100%;
   height: 400px;
-
-
   background-image: url("../Images/Test.jpeg");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
+}
+.Spotlight{
+  padding:20px;
+  display: flex;
+  justify-content: baseline;
+  background-color: rgb(255, 34, 34);
+  gap: 20px;
+}
+.TextProject{
+  background-color: bisque;
+  padding: 10px;
+  border-radius: 16px;
+}
+.ImageProject{
+  padding: 20px;
+  background-color: blue;
+  border-radius: 16px;
+}
+.Filter{
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+.Filter p{
+  border-radius: 16px;
+  padding: 20px;
+  background-color: brown;
 }
