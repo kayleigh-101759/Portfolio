@@ -1,6 +1,10 @@
 body{
+  color: black;
+  background-color: rgb(23, 21, 29);
   margin: 0;
   font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-size: 18px;
+  font-weight: 500;
 }
 
 header {
@@ -13,7 +17,7 @@ header {
 header p{
   color: orange;
   font-size: 18px;
-  text-shadow: ;
+  text-shadow: 2px 2px 5px red;
 }
 
 .image {
@@ -25,29 +29,41 @@ header p{
   background-repeat: no-repeat;
 }
 .Spotlight{
+  margin: 20px;
+  border-radius: 16px;
   padding:20px;
   display: flex;
   justify-content: baseline;
-  background-color: rgb(255, 34, 34);
-  gap: 20px;
+  background-color: rgba(217, 87, 22, 0.66);;
+  gap: 40px;
+  box-shadow: 0px 0px 20px 11px rgb(102, 49, 49) inset;
 }
 .TextProject{
-  background-color: bisque;
+  background-color: rgb(255, 138, 50, 0.66);
   padding: 10px;
   border-radius: 16px;
+  box-shadow: 5px 5px 10px 5px rgba(27, 3, 52, 0.533);
+}
+.TextProject a{
+  color: rgb(255, 255, 255);
+  text-decoration: none;
+  border-radius: 16px;
+  padding: 10px;
+  background-color:  orange;
 }
 .ImageProject{
   padding: 20px;
-  background-color: blue;
+  background-color: rgba(255, 139, 50, 0.66);
+  box-shadow: 5px 5px 10px 5px rgba(27, 3, 52, 0.533);
   border-radius: 16px;
 }
 .Filter{
   display: flex;
-  justify-content: center;
+  justify-content: baseline;
   gap: 10px;
 }
 .Filter p{
   border-radius: 16px;
-  padding: 20px;
-  background-color: brown;
+  padding: 10px;
+  background-color:  orange;
 }
