@@ -9,13 +9,14 @@ body{
 }
 
 header {
-  margin: 0;
+  margin: 0px;
+  padding: 20px;
   background-color: rgb(27, 17, 36);
   display: flex;
   justify-content: space-evenly;
 }
 
-header p{
+header a{
   color: orange;
   font-size: 18px;
   text-shadow: 2px 2px 5px red;
@@ -36,46 +37,103 @@ header p{
   margin: 20px;
   border-radius: 16px;
   padding: 10px;
-  background-color: rgba(217, 22, 22, 0.66);;
+  background-color: rgba(54, 11, 83, 0.66);
+  box-shadow: 0px 0px 20px 11px rgb(83, 49, 102) inset;
   gap: 40px;
-  box-shadow: 0px 0px 20px 11px rgb(115, 12, 12) inset;
 }
-.Spotlight{
+.Intro h1{
+  color: white;
+}
+.Intro p{
+  color: white;
+}
+
+.Spotlight {
   margin: 20px;
   border-radius: 16px;
-  padding:20px;
+  padding: 20px;
   display: flex;
-  justify-content: baseline;
-  background-color: rgba(217, 87, 22, 0.66);;
-  gap: 40px;
+  justify-content: warp;
+  gap: 10px;
+  background-color: rgba(54, 11, 83, 0.66);
+  box-shadow: 0px 0px 20px 11px rgb(83, 49, 102) inset;
+}
+
+.Spotlight.active {
+  background-color: rgba(217, 87, 22, 0.66);
   box-shadow: 0px 0px 20px 11px rgb(102, 49, 49) inset;
 }
-.TextProject{
-  background-color: rgb(255, 138, 50, 0.66);
+
+/* TextProject */
+.TextProject {
   padding: 10px;
   border-radius: 16px;
+  background-color: rgba(54, 11, 83, 0.66);
+  box-shadow: 0px 0px 20px 11px rgb(83, 49, 102) inset;
+
+}
+
+.Spotlight.active .TextProject {
+  background-color: rgb(255, 138, 50, 0.66);
   box-shadow: 5px 5px 10px 5px rgba(27, 3, 52, 0.533);
 }
-.TextProject a{
+
+.TextProject a {
   color: rgb(255, 255, 255);
   text-decoration: none;
   border-radius: 16px;
   padding: 10px;
-  background-color:  orange;
+  background-color: orange;
 }
-.ImageProject{
+
+/* ImageProject */
+.ImageProject {
   padding: 20px;
-  background-color: rgba(255, 139, 50, 0.66);
-  box-shadow: 5px 5px 10px 5px rgba(27, 3, 52, 0.533);
+  background-color: rgba(54, 11, 83, 0.66);
+  box-shadow: 0px 0px 20px 11px rgb(83, 49, 102) inset;
   border-radius: 16px;
 }
-.Filter{
+
+.Spotlight.active .ImageProject {
+  background-color: rgba(255, 139, 50, 0.66);
+  box-shadow: 5px 5px 10px 5px rgba(27, 3, 52, 0.533);
+}
+
+/* Filter */
+.Filter {
   display: flex;
   justify-content: baseline;
   gap: 10px;
 }
-.Filter p{
+
+.Filter p {
   border-radius: 16px;
   padding: 10px;
-  background-color:  orange;
+  background-color: orange;
+}
+
+.Spotlight,
+.TextProject,
+.ImageProject,
+.Filter {
+  transition: background-color 0.4s ease,
+    color 0.4s ease,
+    border-color 0.4s ease;
+}
+
+.List{
+  background-color: brown;
+  padding: 20px;
+  border-radius: 16px;
+}
+h1, h3, p{
+  margin-top: 10px;
+  margin-bottom: 10px;
+  margin-left: 5px;
+}
+ul, li{
+  margin: 0;
+}
+h1{
+  color: white;
 }
