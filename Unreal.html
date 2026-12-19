@@ -27,26 +27,56 @@
                 <p>Nodes</p>
             </div>
 
-            <p>Ik wilde graag stage doen in Unreal of Unity. Omdat ik weinig ervaring heb in die eniges wilde ik graag
-                een makkelijke game maken.
-                Coco & Co was de perfecte start. Ik begon met een kleurplaat dat je maar met een paar kleuren de
-                characters kon invullen.
-                Ik vond het fantasitisch hoe ik die game heb verbeterd. Ik heb enorm veel geleerd in de eerste paar
-                maanden dat ik er mee bezig was.
-                De mini game is echt leuk geworden.
-            </p>
-            <h3>Systemen die ik gemaakt heb</h3>
-            <ul>
-                <li>Selectie keuze</li>
-                <li>Geanimeerde vogel</li>
-                <li>Save systeem</li>
-                <li>Vul en handmatig teken systemen</li>
-            </ul>
+            <div class="Story">
+                <p class="StoryText active">De kleurplaten app was de eerste game die ik tijdens mijn stage bij Studio
+                    Rewind heb gedaan. Coco & Co is een kindergame voor 4 tot 6-jarige en is gebaseerd op het
+                    prentenboek van het jaar 2021. Het bedrijf ken de schrijfster en zitten al bijna 4 jaar aan deze
+                    game.<br><br>
+                    Toen ik begon aan de mini-game was er al een eerste versie. Een kleurplaat met verschillende
+                    kleuren,
+                    waarbij je de karakters kon inkleuren en ze vervolgens tot leven kwamen. </p>
+                <p class="StoryText"><span class="bold-title">Infinited scroller:</span><br> Het systeem bepaalt de
+                    grootte en de hoeveelheid kleuren dat je
+                    op je scherm zien. De lijst met kleuren wordt 3 keer gekopieerd, zodat het oneindig lijkt. Maar
+                    eigenlijk word je terug geteleporteerd als je aan het einde van die 2de lijst bent.
+                    <br><br>
+                    <span class="bold-title">Handmatig tekenen:</span><br> Het tekenen wordt elke frame bijgehouden en
+                    word in een materiaal van een render
+                    target gezet. Het system maak zelf de connectie tussen 2 tick-punten. Het tekenen moet voelen als
+                    waterverf, hoe langer je tekent de minder verf er zichtbaar is op je tekening.
+                </p>
+                <p class="StoryText"><span class="bold-title">Meng systeem:</span><br>De lijnen konden al wel mengen,
+                    omdat ze werken met transparanties. Alleen
+                    het vul systeem kon nog niet mengen. Dat hebben ik opgelost met een bake system dat het gevulde
+                    karacter ook in de render targets van het tekenen zet.
+                    <br><br>
+                    <span class="bold-title">Thumbnail:</span><br> De thumbnail is verbonden met het (auto) save systeem
+                    die maak elke keer een screenshot maak
+                    en de render targets opslaat. De screenshot wordt gebruikt bij de thumbnail en de render targets
+                    worden geïmporteerd, dus als je op verder klikt krijg je jouw oude tekening terug.
+                </p>
+                <p class="StoryText">Ik vind dat de kleurplaten app ernorm is veranderd sinds dat ik het heb gekregen.
+                    Ook heb ik heel veel kennis opgedaan in unreal en het maken van een game waar de doelgroep erg
+                    belangrijk is. Dit is mijn eerste game die ook gepubliceerd gaat worden.<br><br> Zelfs al heb ik AI
+                    gebruik
+                    voor het project snap ik nu beter wat er allemaal moet gebeuren in een game. En ik heb veel
+                    geleerd over mijzelf, zoals wat ik leuk en minder leuk vind om te doen in dat proces. </p>
+            </div>
+            <div class="StoryButtons">
+                <button class="active">Voorbereiding</button>
+                <button>Proces</button>
+                <button>Proces 2</button>
+                <button>Terugblik</button>
+            </div>
+            <br>
         </div>
+
         <div class="ImageProject">
-            <video controls width="800">
-                <source src="Images/Coco_ColoringApp.mp4" type="video/mp4">
-            </video>
+            <video class="MediaItem active" controls muted src="Images/Coco_ColoringApp.mp4"></video>
+            <video class="MediaItem" controls muted src="Images/Coco_ColoringApp.mp4"></video>
+            <video class="MediaItem" controls muted src="Images/Coco_ColoringApp.mp4"></video>
+            <button class="MediaPrev">‹</button>
+            <button class="MediaNext">›</button>
         </div>
     </div>
 
@@ -56,30 +86,49 @@
 
             <div class="Filter">
                 <p>Unreal</p>
-                <p>Stage</p>
+                <p>stage</p>
                 <p>Nodes</p>
             </div>
 
-            <p>Er zijn de laatste tijd veel installaties die je wat laten maken en dat word dan geprojecteerd. We hebben
-                dit als
-                inspiratie gebruik voor maak je eigen vogel. De 2de minigame voor mijn stage. Je kan je eigen vogel
-                selecteren
-                en die kan je weer inkleuren met het zelfde system als de Kleurplaten app. Daarnaast komt je vogel
-                overall in het spel tegen
-                zoals in het main menu en een poppetje dat je kan kiezen voor het vlieg spel.
-            </p>
-            <h3>Systemen die ik gemaakt heb</h3>
-            <ul>
-                <li>Vis systeem</li>
-                <li>Teleporteren</li>
-                <li>Quest systeem</li>
-                <li>Slaap systeem</li>
-            </ul>
+            <div class="Story">
+                <p class="StoryText active">Er zijn de laatste tijd veel installaties waarbij je iets mag maken dat
+                    vervolgens op een groot scherm wordt laten zien. Ook heeft de game DrawQuarium veel inspiratie
+                    opgedaan voor het idee 'Maak je eigen vogel'.<br><br> Ons idee is dat je een vogel kunt kiezen en
+                    met het
+                    teken- en vulsysteem kunt inkleuren. Daarna komt deze langs vliegen bij het hoofdmenu en kun je hem
+                    als karakter kiezen in het vliegspel.</p>
+                <p class="StoryText"><span class="bold-title">Selectiesysteem:</span><br>Je hebt een interface waarin je
+                    verschillende vleugels, snavels en lichamen kunt kiezen. Als je iets kiest wordt gelijkt je vogel
+                    geüpdatet.
+                    En kan je meteen zien hoe die er dan uitziet.
+                    <br><br><span class="bold-title">Animaties:</span><br>
+                    Het belangrijkste aan deze game zijn de animaties, waarbij de tekening meebeweegt. Gelukkig heb ik
+                    dit in één Blueprint gefixt. In het tweede level staat de vogel één frame in het midden van het
+                    scherm, zodat de render targets goed staan. Daarna wordt de vogel met dezelfde Blueprint naar de
+                    juiste plek verplaatst. Vervolgens vliegt hij het scherm in en gaat hij op een tak
+                    zitten.
+                </p>
+                <p class="StoryText">Ik ben volop bezig met deze minigame. Zo ben ik voornamelijk bezig met een werkend
+                    prototype. We zijn ook bezig om deze game nog verder uit te breiden,
+                    zodat het echt meer wordt dan alleen een selecteer je vogel.<br><br> We willen dat je met jouw
+                    vogel letters en nummers kunt laten vliegen. Na het maken van de vogel kan het kind bijvoorbeeld het
+                    cijfer 8 tekenen, waarna de vogel in de vorm van een 8 vliegt. Zo wordt de minigame ook leerzaam.
+                </p>
+            </div>
+            <br>
+            <div class="StoryButtons">
+                <button class="active">Voorbereiding</button>
+                <button>Proces</button>
+                <button>Terugblik</button>
+            </div>
         </div>
+
         <div class="ImageProject">
-            <video controls width="800">
-                <source src="Images/CraftingV1.mp4" type="video/mp4">
-            </video>
+            <video class="MediaItem active" controls muted src="Images/CraftingV1.mp4"></video>
+            <video class="MediaItem" controls muted src="Images/CraftingV1.mp4"></video>
+            <video class="MediaItem" controls muted src="Images/CraftingV1.mp4"></video>
+            <button class="MediaPrev">‹</button>
+            <button class="MediaNext">›</button>
         </div>
     </div>
 
@@ -89,123 +138,104 @@
 
             <div class="Filter">
                 <p>Unreal</p>
-                <p>Stage intake</p>
+                <p>stage intake</p>
                 <p>Nodes</p>
-            </div>
-            <p>Dit was mijn eerste game in unreal enige. Ik besloot om een oude schoolopdracht te hergebruiken voor deze
-                intake.
-                Ik vond namelijk het idee erg leuk maar heb het tijdens te school opdracht niet waar kunnen maken. Het
-                was een game
-                verhaal waarbij midden in het bos alleen bent met je caravan. En er gebeuren "gekke" dingen. Ik heb
-                enorm veel geleerd
-                tijdens deze opdracht zowel als in unreal werken als game development in het geheel. </p>
-            <h3>Systemen die ik gemaakt heb</h3>
-            <ul>
-                <li>Vis systeem</li>
-                <li>Teleporteren</li>
-                <li>Quest systeem</li>
-                <li>Collector</li>
-                <li>Rock, paper, scissers</li>
-            </ul>
-        </div>
-        <div class="ImageProject">
-            <video controls width="800">
-                <source src="Images/HauntedCaravanV2.mp4" type="video/mp4">
-            </video>
-        </div>
-    </div>
-
-    <div class="Spotlight">
-        <div class="TextProject">
-            <h1>kyudo (Namen verbeteren) Club</h1>
-
-            <div class="Filter">
-                <p>Unreal</p>
-                <p>Eigen Project</p>
-                <p>Nodes</p>
-            </div>
-
-            <p>Ik ben op dit moment bezig met Kydo Club. Het is een game geinspireert bij een anime genaam Tsurune,
-                Daarnaast
-                wilde ik graag een sport anime maken. En Boogschieten was 1 van de makkelijkste sporten om te maken in
-                een game.
-                Tot nu toe heb ik alleen het Boogschieten werkend en ik ben bezig met de story en andere spelers die
-                kunnen schieten in het spel.
-            </p>
-            <h3>Systemen die ik gemaakt heb</h3>
-            <ul>
-                <li>Boogschieten</li>
-            </ul>
-        </div>
-        <div class="ImageProject">
-            <video controls width="800">
-                <source src="Images/KudoClub.mp4" type="video/mp4">
-            </video>
-        </div>
-    </div>
-
-
-
-    <div class="Spotlight">
-        <div class="TextProject">
-            <h1>Kyudo Club</h1>
-
-            <div class="StoryButtons">
-                <button class="active">Voorbereiding</button>
-                <button>Proces</button>
-                <button>Terugblik</button>
-                <button>Terugblik</button>
             </div>
 
             <div class="Story">
-                <p class="StoryText active">k ben op dit moment bezig met Kydo Club. Het is een game geinspireert bij
-                    een anime genaam Tsurune,
-                    Daarnaast wilde ik graag een sport anime maken. En Boogschieten was 1 van de makkelijkste sporten om
-                    te maken in een game.
-                    Tot nu toe heb ik alleen het Boogschieten werkend en ik ben bezig met de story en andere spelers die
-                    kunnen schieten in het spel.</p>
-                <p class="StoryText">Infinite scroller: Het systeem bepaalt de grootte en het aantal kleuren op je
-                    scherm. Vervolgens wordt dezelfde kleurenlijst drie keer achter elkaar gekopieerd, waardoor het
-                    oneindig lijkt. Aan het einde van de middelste lijst word je teruggeteleporteerd naar het begin of
-                    einde ervan.
-                    Handmatig tekenen: Het tekenen wordt elke frame bijgewerkt via een event tick op een materiaal met
-                    een render target. Het systeem verbindt automatisch twee tick-punten. Het tekenen voelt als
-                    waterverf: hoe langer je tekent, hoe minder verf en kleur zichtbaar wordt. Hierdoor kun je kleuren
-                    makkelijker mengen.
-                    Thumbnail: De thumbnail is gekoppeld aan het (auto)save-systeem, dat telkens een screenshot maakt en
-                    de render targets opslaat. De screenshot wordt gebruikt als thumbnail. Wanneer je op verder klikt,
-                    worden de render targets geïmporteerd, zodat je verder kunt met je oude tekening.</p>
-                <p class="StoryText">Infinited scroller:<br> Het systeem bepaalt de grootte en de hoeveelheid kleuren
-                    dat je op je scherm zien. De lijst met kleuren wordt 3 keer gekopieerd zodat het oneindig lijkt.
-                    Maar eigenlijk word je terug geteleporteerd als je aan het einde van die 2de lijst bent.
-
-                    <br><br>Handmatig tekenen:<br> Het tekenen wordt elke frame bijgehouden en word in een materiaal van
-                    een render target gezet. Het system maak zelf de connectie tussen 2 tick punten. Het tekenen moet
-                    voelen als waterverf, hoe langer je tekent de minder verf er zichtbaar is op je tekening.
+                <p class="StoryText active">Omdat ik nog nooit in Unreal had gewerkt, wilde mijn praktijkbegeleider dat
+                    ik een game zou maken. Als ik iets aan hem kon laten zien, kon hij bepalen of hij mij zou aannemen
+                    voor de game design-stageplek. <br><br>In plaats van een hele nieuwe game te verzinnen, wilde ik een
+                    schoolopdracht opnieuw doen. Het genre van die opdracht was horror en het moest gebruik maken van
+                    een jumpscare. Voor die opdracht had ik al een caravan gemaakt. Die besloot ik dus te hergebruiken
+                    voor deze remake van de game.</p>
+                <p class="StoryText"><span class="bold-title">Vis systeem:</span><br>Als je naar de dok ging, kon je
+                    aangeven dat je wilde gaan vissen. Je hebt dan een groen balkje dat je omhoog en omlaag kunt bewegen
+                    met W en S. De vis stuitert tegen de boven- en onderkant met een willekeurig stuiternummer. Zo is
+                    het moeilijker om de vis te pakken. Als de progressbar 100% is, betekent dat dat je één vis hebt
+                    gevangen.
+                    <br><br><span class="bold-title">Quest Systeem:</span><br>
+                    Er waren verschillende box overlaps die het volgende onderdeel van het verhaal konden aangeven. Dit
+                    kan alleen geactiveerd worden als je al zo ver bent in het verhaal. Denk aan een Boolean die waar
+                    wordt als je iets hebt gehaald.
                 </p>
-                <p class="StoryText">Infin<br> Het systeem bepaalt de grootte en de hoeveelheid kleuren
-                    dat je op je scherm zien. De lijst met kleuren wordt 3 keer gekopieerd zodat het oneindig lijkt.
-                    Maar eigenlijk word je terug geteleporteerd als je aan het einde van die 2de lijst bent.
-
-                    <br><br>Handmatig tekenen:<br> Het tekenen wordt elke frame bijgehouden en word in een materiaal van
-                    een render target gezet. Het system maak zelf de connectie tussen 2 tick punten. Het tekenen moet
-                    voelen als waterverf, hoe langer je tekent de minder verf er zichtbaar is op je tekening.
+                <p class="StoryText"><span class="bold-title">BBQ systeem:</span><br>Als je de vissen hebt, kun je die
+                    op de BBQ leggen. Als alle vissen erop liggen, wordt de zon versneld, waardoor het opeens nacht is.
+                    Dit geeft aan dat de tijd versnelt. Ook heb ik ervoor gezorgd dat je kunt zien dat je 2 van de 4
+                    vissen hebt opgegeten. Als je niet genoeg vissen hebt, wordt er gezegd dat je naar de rivier moet om
+                    te gaan vissen.</p>
+                <p class="StoryText">Dit is mijn allereerste project in Unreal en een project waarbij ik eindelijk echt
+                    het gevoel heb dat het is afgerond. Ik had er erg veel plezier mee en ik weet dat ik dit echt wil
+                    gaan doen.<br><br> Voor dit project heb ik zo veel mogelijk kleine systemen erin gezet, zodat ik
+                    veel
+                    verschillende dingen kan leren. Ik heb deze game ook aan veel verschillende mensen laten zien en hun
+                    meningen erin verwerkt voordat ik hem aan mijn praktijkbegeleider liet zien.
                 </p>
             </div>
             <br>
+            <div class="StoryButtons">
+                <button class="active">Voorbereiding</button>
+                <button>Proces</button>
+                <button>Proces 2</button>
+                <button>Terugblik</button>
+            </div>
         </div>
 
         <div class="ImageProject">
-            <video class="MediaItem active" controls muted src="Images/KudoClub.mp4"></video>
-            <img class="MediaItem" src="Images/MainHobbies.png" alt="">
-            <img class="MediaItem" src="Images/MainHobbies.png" alt="">
-            <img class="MediaItem" src="Images/MainUnity.png" alt="">
-            <video class="MediaItem" controls muted src="Images/Coco_ColoringApp.mp4"></video>
+            <video class="MediaItem active" controls muted src="Images/HauntedCaravanV2.mp4"></video>
+            <video class="MediaItem" controls muted src="Images/HauntedCaravanV2.mp4"></video>
+            <video class="MediaItem" controls muted src="Images/HauntedCaravanV2.mp4"></video>
+            <video class="MediaItem" controls muted src="Images/HauntedCaravanV2.mp4"></video>
             <button class="MediaPrev">‹</button>
             <button class="MediaNext">›</button>
         </div>
     </div>
 
+    <div class="Spotlight">
+        <div class="TextProject">
+            <h1>Kyduo Club</h1>
+
+            <div class="Filter">
+                <p>Unreal</p>
+                <p>Eigen opdracht</p>
+                <p>Nodes</p>
+            </div>
+
+            <div class="Story">
+                <p class="StoryText active">Ik wilde altijd al een game over sport maken. Daarnaast had ik een anime
+                    gekeken over Kyudo, wat een vorm van boogschieten is. De anime heet Tsurune en is de inspiratie voor
+                    Kyudo Club.<br><br> Maar ik wilde een andere manier van boogschieten dan alleen vasthouden en richten.
+                    Daarom is het doel van deze game om een interessantere manier van boogschieten te vinden.</p>
+                <p class="StoryText"><span class="bold-title">Boogschieten:</span><br>Tot nu toe heb ik alleen het
+                    vasthouden en richten. Maar als je de boog vasthoudt, gaat de progressbar omhoog en daarmee wordt de
+                    kracht van je schot bepaald. Er zit ook zwaartekracht in het spel, waardoor je pijl naar beneden
+                    gaat. Hierdoor moet je anders richten dan recht op het doel.
+                    <br><br><span class="bold-title">School kiezen:</span><br>
+                    Ik heb nu een hele simpele interface. Maar dit wordt het scherm om je school te kiezen. Naar welke
+                    school je gaat, bepaalt ook de moeilijkheid van het spel en de verhaallijn die erin gaat komen.
+                </p>
+                <p class="StoryText">Ik ben volop bezig met de game. Maar het schieten voelt al fijn aan. En ik denk dat
+                    een andere manier van boogschieten een erg leuk doel is om uit te proberen.<br><br> Ik heb geen idee of deze
+                    game ooit zo ver komt dat die gepubliceerd kan worden. Ik hoop het wel, alleen moet er dan nog enorm
+                    veel gebeuren om de game klaar te hebben.
+                </p>
+            </div>
+            <br>
+            <div class="StoryButtons">
+                <button class="active">Voorbereiding</button>
+                <button>Proces</button>
+                <button>Terugblik</button>
+            </div>
+        </div>
+
+        <div class="ImageProject">
+            <video class="MediaItem active" controls muted src="Images/KudoClub.mp4"></video>
+            <video class="MediaItem" controls muted src="Images/KudoClub.mp4"></video>
+            <video class="MediaItem" controls muted src="Images/KudoClub.mp4"></video>
+            <button class="MediaPrev">‹</button>
+            <button class="MediaNext">›</button>
+        </div>
+    </div>
 
     <footer>
         <p>Bedankt voor het bekijken van mijn Unreal Projecten! </p>
