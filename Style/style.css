@@ -325,3 +325,9 @@ h1 {
 .bold-title {
     font-weight: bold;
 }
+
+#imageItem {
+  width: 600px;
+  max-height: 400px;
+  object-fit: cover;
+}
