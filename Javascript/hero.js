@@ -1,13 +1,13 @@
 // Videos for the LEFT side
 const leftVideos = [
-  "Images/Coco_ColoringApp.mp4",
-  "Images/Hackaton.mp4"
+  "Images/WordHeroBanner_PerfectSkate.mp4",
+  "Images/UnrealHeroBanner_Interface.mp4"
 ];
 
 // Videos for the RIGHT side
 const rightVideos = [
-  "Images/CraftingV1.mp4",
-  "Images/HauntedCaravanV2.mp4"
+  "Images/FigmaHero_PerfectSkate.mp4",
+  "Images/UnrealHeroBanner_Worldbuilding.mp4"
 ];
 
 // This function makes one video element play through a list, forever
