@@ -293,12 +293,10 @@ h1 {
 .MediaItem {
   display: none;
   width: 800px;
+  height: 400px;
+  object-fit: cover;
 }
-.MediaItem img{
-  display: none;
-  width: 800px;
-  max-height: 400px;
-}
+
 .MediaItem.active {
   display: block;
   animation: fadeIn 0.4s ease;
@@ -327,7 +325,7 @@ h1 {
 }
 
 #imageItem {
-  width: 600px;
+  width: 800px;
   height: 400px;
   object-fit: cover;
 }
