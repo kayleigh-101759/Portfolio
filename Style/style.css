@@ -41,13 +41,15 @@ header a::after {
 header a:hover::after {
   width: 100%;
 }
-footer{
+
+footer {
   margin: 0px;
   padding: 20px;
   background-color: rgb(27, 17, 36);
   bottom: 0px;
   color: white;
 }
+
 h1,
 h3,
 p {
@@ -64,6 +66,7 @@ li {
 h1 {
   color: white;
 }
+
 .image {
   display: flex;
   width: 100%;
@@ -141,6 +144,7 @@ h1 {
   background-color: rgb(255, 138, 50, 0.66);
   box-shadow: 5px 5px 10px 5px rgba(27, 3, 52, 0.533);
 }
+
 .TextProject a {
   color: rgb(255, 255, 255);
   text-decoration: none;
@@ -151,22 +155,22 @@ h1 {
 }
 
 .TextProject a span {
-    position: relative;
+  position: relative;
 }
 
 .TextProject a span::after {
-    content: "";
-    position: absolute;
-    left: 0;
-    bottom: 1px;
-    width: 0;
-    height: 2px;
-    background-color: rgb(255, 255, 255);
-    transition: width 0.3s ease;
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 1px;
+  width: 0;
+  height: 2px;
+  background-color: rgb(255, 255, 255);
+  transition: width 0.3s ease;
 }
 
 .TextProject a:hover span::after {
-    width: 100%;
+  width: 100%;
 }
 
 /* ImageProject */
@@ -176,7 +180,8 @@ h1 {
   box-shadow: 0px 0px 20px 11px rgb(83, 49, 102) inset;
   border-radius: 16px;
 }
-#Main img{
+
+#Main img {
   width: 600px;
   max-height: 400px;
 }
@@ -198,35 +203,36 @@ h1 {
 }
 
 .Filter a {
-    color: rgb(255, 255, 255);
-    border-radius: 16px;
-    padding: 5px;
-    background-color: orange;
-    text-decoration: none;
+  color: rgb(255, 255, 255);
+  border-radius: 16px;
+  padding: 5px;
+  background-color: orange;
+  text-decoration: none;
 }
 
 .Filter a span {
-    position: relative;
+  position: relative;
 }
 
 .Filter a span::after {
-    content: "";
-    position: absolute;
-    left: 0;
-    bottom: 1px;
-    width: 0;
-    height: 2px;
-    background-color: rgb(255, 255, 255);
-    transition: width 0.3s ease;
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 1px;
+  width: 0;
+  height: 2px;
+  background-color: rgb(255, 255, 255);
+  transition: width 0.3s ease;
 }
 
 .Filter a:hover span::after {
-    width: 100%;
+  width: 100%;
 }
 
 .Spotlight,
 .TextProject,
 .ImageProject,
+.SpotlightTitle,
 .Filter {
   transition: background-color 0.4s ease,
     color 0.4s ease,
@@ -255,6 +261,7 @@ h1 {
     opacity: 0;
     transform: translateX(-20px);
   }
+
   to {
     opacity: 1;
     transform: translateX(0);
@@ -287,7 +294,8 @@ h1 {
 
 .ImageProject {
   position: relative;
-  flex-shrink: 0; /* don't let flex make it smaller */
+  flex-shrink: 0;
+  /* don't let flex make it smaller */
 }
 
 .MediaItem {
@@ -317,15 +325,79 @@ h1 {
   z-index: 1;
 }
 
-.MediaPrev { left: 10px; }
-.MediaNext { right: 10px; }
+.MediaPrev {
+  left: 10px;
+}
+
+.MediaNext {
+  right: 10px;
+}
 
 .bold-title {
-    font-weight: bold;
+  font-weight: bold;
 }
 
 #imageItem {
   width: 800px;
   height: 400px;
   object-fit: cover;
+}
+
+/* Title on top, images below */
+.Spotlight.SpotlightColumn {
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  justify-content: flex-start;
+  align-items: stretch;
+  height: auto;
+  padding-left: 0;
+  padding-right: 0;
+}
+
+.SpotlightTitle {
+  align-self: center;
+  margin: 0 0 25px 0;
+  color: rgb(255, 255, 255);
+  border-radius: 16px;
+  padding: 10px;
+  background-color: rgba(54, 11, 83, 0.66);
+  text-align: center;
+}
+
+.Spotlight.active .SpotlightTitle {
+  background-color: rgb(255, 138, 50, 0.66);
+}
+
+.SpotlightTitle span {
+  position: relative;
+}
+
+/* The scrolling row */
+.InfiniteScroll {
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    gap: 40px; /* bigger number = more space between the images */
+    width: 100%;
+    overflow: hidden;
+}
+
+.InfiniteScroll>* {
+  flex-shrink: 0;
+}
+
+.InfiniteScroll {
+    cursor: grab;
+    user-select: none;
+    touch-action: pan-y;
+}
+
+.InfiniteScroll.Dragging {
+    cursor: grabbing;
+}
+
+#Inf img {
+  width: 600px;
+  height: 300px;
 }
