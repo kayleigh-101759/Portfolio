@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="Style/style.css">
+</head>
+
+<body>
+    <header>
+        <a href="E_index.html">Main</a>
+        <a href="E_Unreal.html">Unreal</a>
+        <a href="E_Unity.html">Unity</a>
+        <a href="E_Software.html">Software</a>
+        <a href="E_Hobbies.html">Hobbies</a>
+        <a href="../Unreal.html">Dutch</a>
+    </header>
+
+    <div class="Spotlight">
+        <div class="TextProject">
+            <h1>Coloring App</h1>
+
+            <div class="Filter">
+                <p>Unreal</p>
+                <p>Internship</p>
+                <p>Nodes</p>
+            </div>
+
+            <div class="Story">
+                <p class="StoryText active">The coloring app was the first game I worked on during my internship at Studio
+                    Rewind. Coco & Co is a children's game for ages 4 to 6 and is based on the
+                    picture book of the year 2021. The company knows the author and has been working on this
+                    game for almost 4 years.<br><br>
+                    When I started working on the mini-game, there was already a first version. A coloring page with different
+                    colors, where you could color in the characters and then bring them to life. </p>
+                <p class="StoryText"><span class="bold-title">Infinite scroller:</span><br> The system determines the
+                    size and the number of colors that you
+                    see on your screen. The list of colors is copied 3 times, making it seem infinite. But
+                    actually, you are teleported back when you reach the end of the second list.
+                    <br><br>
+                    <span class="bold-title">Manual drawing:</span><br> The drawing is tracked every frame and
+                    is placed in a render target material. The system automatically creates the connection between
+                    2 tick points. The drawing should feel like watercolor; the longer you draw, the less paint
+                    is visible on your drawing.
+                </p>
+                <p class="StoryText"><span class="bold-title">Blending system:</span><br>The lines could already blend
+                    because they work with transparency. However,
+                    the filling system could not blend yet. I solved this with a bake system that also places the filled
+                    character in the render targets used for drawing.
+                    <br><br>
+                    <span class="bold-title">Thumbnail:</span><br> The thumbnail is connected to the (auto) save system,
+                    which takes a screenshot each time
+                    and saves the render targets. The screenshot is used for the thumbnail, and the render targets
+                    are imported, so when you click continue, you get your old drawing back.
+                </p>
+                <p class="StoryText">I think the coloring app has changed enormously since I received it.
+                    I have also gained a lot of knowledge in Unreal and in creating a game where the target audience is very
+                    important. This is my first game that will also be published.<br><br> Even though I used AI
+                    for the project, I now understand better what needs to happen in a game. And I have learned a lot
+                    about myself, such as what I enjoy and what I enjoy less during that process. </p>
+            </div>
+            <div class="StoryButtons">
+                <button class="active">Preparation</button>
+                <button>Process</button>
+                <button>Process 2</button>
+                <button>Reflection</button>
+            </div>
+            <br>
+        </div>
+
+        <div class="ImageProject">
+            <img id="imageItem" class="MediaItem active" src="Images/Coco_DrawingBefore.png" alt="">
+            <img id="imageItem" class="MediaItem" src="Images/CocoDrawing.png" alt="">
+            <img id="imageItem" class="MediaItem" src="Images/ThumbnailScreenshot.jpg" alt="">
+            <video class="MediaItem" controls muted src="Images/Coco_ColoringApp.mp4"></video>
+            <button class="MediaPrev">‹</button>
+            <button class="MediaNext">›</button>
+        </div>
+    </div>
+
+    <div class="Spotlight">
+        <div class="TextProject">
+            <h1>Create Your Own Bird</h1>
+
+            <div class="Filter">
+                <p>Unreal</p>
+                <p>Internship</p>
+                <p>Nodes</p>
+            </div>
+
+            <div class="Story">
+                <p class="StoryText active">Recently, there have been many installations where you can create something
+                    that is then displayed on a large screen. The game DrawQuarium also provided a lot of inspiration
+                    for the idea of 'Create Your Own Bird'.<br><br> Our idea is that you can choose a bird and
+                    color it in using the
+                    drawing and filling system. After that, it flies past the main menu and you can
+                    choose it as a character in the flying game.</p>
+                <p class="StoryText"><span class="bold-title">Selection system:</span><br>You have an interface where you
+                    can choose different wings, beaks and bodies. When you select something, your bird is immediately
+                    updated.
+                    This allows you to see what it looks like right away.
+                    <br><br><span class="bold-title">Animations:</span><br>
+                    The most important part of this game is the animations, where the drawing moves along with the bird. Fortunately, I
+                    fixed this in one Blueprint. In the second level, the bird stays in the middle of the
+                    screen for one frame, so the render targets are positioned correctly. After that, the bird is moved to
+                    the right position using the same Blueprint. Then it flies onto the screen and
+                    sits on a branch.
+                </p>
+                <p class="StoryText">I am currently working hard on this mini-game. I am mainly working on creating a working
+                    prototype. We are also working on expanding this game further,
+                    so that it becomes more than just a game where you select your bird.<br><br> We want you to be able to
+                    make letters and numbers fly with your bird. For example, after creating the bird, the child can draw the
+                    number 8, after which the bird flies in the shape of an 8. This also makes the mini-game educational.
+                </p>
+            </div>
+            <br>
+            <div class="StoryButtons">
+                <button class="active">Preparation</button>
+                <button>Process</button>
+                <button>Reflection</button>
+            </div>
+        </div>
+
+        <div class="ImageProject">
+            <video class="MediaItem active" controls muted src="Images/Reference_CraftingBird_figma.mp4"></video>
+            <video class="MediaItem" controls muted src="Images/CraftingV1.mp4"></video>
+            <img id="imageItem" class="MediaItem" src="Images/ReferenceV2.png" alt="">
+            <button class="MediaPrev">‹</button>
+            <button class="MediaNext">›</button>
+        </div>
+    </div>
+
+    <div class="Spotlight">
+        <div class="TextProject">
+            <h1>Haunted Caravan V2</h1>
+
+            <div class="Filter">
+                <p>Unreal</p>
+                <p>Internship Application</p>
+                <p>Nodes</p>
+            </div>
+
+            <div class="Story">
+                <p class="StoryText active">Because I had never worked with Unreal before, my internship supervisor wanted
+                    me to create a game. If I could show him something, he could decide whether to accept me
+                    for the game design internship position. <br><br>Instead of coming up with an entirely new game, I wanted to
+                    redo a school assignment. The genre of that assignment was horror, and it had to include
+                    a jumpscare. For that assignment, I had already created a caravan. So I decided to reuse it
+                    for this remake of the game.</p>
+                <p class="StoryText"><span class="bold-title">Fishing system:</span><br>When you went to the dock, you could
+                    indicate that you wanted to go fishing. You then have a green bar that you can move up and down
+                    using W and S. The fish bounces against the top and bottom with a random bounce value. This makes
+                    it harder to catch the fish. When the progress bar reaches 100%, it means that you have caught one fish.
+                    <br><br><span class="bold-title">Quest System:</span><br>
+                    There were several box overlaps that could trigger the next part of the story. This
+                    can only be activated if you have already progressed far enough in the story. Think of
+                    a Boolean that becomes true when you have completed something.
+                </p>
+                <p class="StoryText"><span class="bold-title">BBQ system:</span><br>When you have the fish, you can
+                    place them on the BBQ. When all the fish are on it, the sun speeds up, suddenly making it nighttime.
+                    This indicates that time is moving faster. I also made sure that you can see that you have eaten 2 out of 4
+                    fish. If you don't have enough fish, you are told to go to the river to
+                    catch some fish.</p>
+                <p class="StoryText">This is my very first project in Unreal and a project where I finally really
+                    feel that it is finished. I really enjoyed working on it, and I know that this is what I want to
+                    do.<br><br> For this project, I added as many small systems as possible, so that I could
+                    learn many
+                    different things. I also showed this game to many different people and incorporated their
+                    opinions before showing it to my internship supervisor.
+                </p>
+            </div>
+            <br>
+            <div class="StoryButtons">
+                <button class="active">Preparation</button>
+                <button>Process</button>
+                <button>Process 2</button>
+                <button>Reflection</button>
+            </div>
+        </div>
+
+        <div class="ImageProject">
+            <img id="imageItem" class="MediaItem active" src="Images/HCV2_RPS.png" alt="">
+            <video class="MediaItem" controls muted src="Images/HCV2_SomeCode.mp4"></video>
+            <video class="MediaItem" controls muted src="Images/HCV2_Trees.mp4"></video>
+            <video class="MediaItem" controls muted src="Images/HauntedCaravanV2.mp4"></video>
+            <button class="MediaPrev">‹</button>
+            <button class="MediaNext">›</button>
+        </div>
+    </div>
+
+    <footer>
+        <p>Thank you for viewing my Unreal Projects! </p>
+        <p>Made with creativity, curiosity and a passion for development. </p>
+        <p>© 2026 – All rights reserved. </p>
+    </footer>
+    <script src="Javascript/Spotlight.js"></script>
+    <script src="Javascript/story.js"></script>
+</body>
+
+</html>
